@@ -41,8 +41,3 @@ From <https://webpack.js.org/loaders/babel-loader/>
 From <https://github.com/jantimon/html-webpack-plugin> 
 
 
-**Add uglifyjs plugin to minify JavaScript**
-
-`npm i -D uglifyjs-webpack-plugin`
-
-From <https://github.com/webpack-contrib/uglifyjs-webpack-plugin> 
